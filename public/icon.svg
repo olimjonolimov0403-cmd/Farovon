@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#09090b" />
+  <rect x="28" y="28" width="456" height="456" rx="96" fill="none" stroke="#fbbf24" stroke-opacity="0.18" stroke-width="4" />
+  <!-- Calligraphic Alif stem -->
+  <path
+    d="M274 176 L274 366 C274 378 264 388 252 388 C240 388 232 378 232 366 L232 194 L274 176 Z"
+    fill="#fbbf24"
+  />
+  <!-- Calligraphic Hamza above -->
+  <path
+    d="M286 118 C270 104 242 106 232 122 C224 134 232 148 250 148 L292 148 L280 162 L222 162"
+    fill="none"
+    stroke="#fbbf24"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

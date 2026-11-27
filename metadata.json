@@ -1,0 +1,6 @@
+{
+  "name": "Алиф — Арабский язык с нуля",
+  "description": "Интерактивное веб-приложение для обучения арабскому языку с нуля: алфавит, чтение с огласовками и прописи для студентов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
